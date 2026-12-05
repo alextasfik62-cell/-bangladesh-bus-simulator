@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Bus Simulator",
+  "description": "Realistic 3D open-world Bangladeshi intercity bus simulator spanning all 8 divisions and 64 districts with authentic buses, physics, passengers, AI traffic, and dynamic road events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
